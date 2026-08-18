@@ -13,7 +13,7 @@
 ## 👩‍💻 About Me
 
 - 🎓 1st Year student pursuing **BSc Honours in Computer Science**
-- 💻 Currently exploring **Artificial Intelligence, IoT, Robotics, and Cloud **
+- 💻 Currently exploring **Artificial Intelligence/ML, IoT, Robotics, and Cloud Computing **
 - 🌱 Constantly sharpening my skills in programming and problem-solving
 - ⚡ Fun fact: I enjoy turning ideas into working code and circuits!
 
